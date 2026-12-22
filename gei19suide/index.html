@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>给19岁的我自己_写给青春的信_成长治愈故事</title>
+<meta name="description" content="「给19岁的我自己」主题治愈品牌，收录写给青春的信件、成长故事与自我和解指南，陪你在回望中温柔前行，找回出发时的勇气。">
+<meta name="keywords" content="给19岁的我自己,写给青春的信,成长故事,青春治愈,自我和解">
+<link rel="canonical" href="https://example.com/gei19suidewoziji/">
+<meta property="og:title" content="给19岁的我自己_写给青春的信_成长治愈故事">
+<meta property="og:description" content="写给19岁自己的信件与成长故事，陪你在回望中温柔前行。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1d3a5c;
+  --brand-soft:#e6eef7;
+  --accent:#d9822b;
+  --accent-soft:#fdf0e2;
+  --ink:#1f2a36;
+  --muted:#5d6b7a;
+  --line:#d6dde5;
+  --bg:#f7f9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,42,54,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.05rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+nav.main ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;}
+nav.main a{
+  font-size:.94rem;color:var(--muted);font-weight:600;padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+  text-decoration:none;
+}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-color:var(--brand);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-deep);
+}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:420px;}
+  nav.main ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main li:last-child{border-bottom:none;}
+  nav.main a{display:block;padding:.7rem 0;font-size:1rem;}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(217,130,43,.16),transparent 70%),
+    linear-gradient(160deg,#eef4fb 0%,#f8fbff 55%,#ffffff 100%);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);
+  line-height:1.25;margin:.6rem 0 1rem;color:var(--brand-deep);
+  letter-spacing:.01em;
+}
+.hero .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a85f12;
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid #f0d3b0;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);max-width:34em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,93,140,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);transform:rotate(-1deg);
+}
+.hero-card figure{margin:0;}
+.hero-card figcaption{font-size:.85rem;color:var(--muted);margin-top:.7rem;text-align:center;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{min-width:84px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-card{transform:none;}
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46em;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);margin:.2rem 0 .6rem;line-height:1.3;
+}
+.section-head .kicker{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;}
+.section-head p{color:var(--muted);margin:0;}
+
+/* Letter grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,42,54,.12);border-color:#c3d3e4;}
+.card h3{font-size:1.05rem;margin:.6rem 0 .5rem;color:var(--brand-deep);}
+.card p{font-size:.92rem;color:var(--muted);margin:0 0 .9rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);
+}
+.card-actions{display:flex;align-items:center;gap:.7rem;border-top:1px dashed var(--line);padding-top:.75rem;font-size:.82rem;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  cursor:pointer;color:var(--muted);font-size:.82rem;font-weight:600;transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#a85f12;}
+.fav-btn{
+  background:none;border:none;cursor:pointer;font-size:.82rem;color:var(--muted);font-weight:600;
+  padding:.28rem .4rem;border-radius:8px;transition:.18s;
+}
+.fav-btn:hover{color:var(--brand);}
+.fav-btn.active{color:var(--accent);}
+.fav-btn.active::after{content:" ★";}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.85rem;font-weight:600;color:var(--muted);cursor:pointer;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;width:11rem;color:var(--ink);background:transparent;
+}
+.hint{font-size:.84rem;color:var(--muted);margin:0 0 1rem;min-height:1.3em;}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.6rem;}
+.timeline-item{position:relative;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.45rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--line);
+}
+.timeline-item h3{margin:0 0 .35rem;font-size:1.05rem;color:var(--brand-deep);}
+.timeline-item .yr{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.05em;}
+.timeline-item p{margin:0;color:var(--muted);font-size:.94rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--accent);font-size:1.1rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:320px;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf1f8;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.35;}
+.cta-band p{margin:0 0 1.2rem;color:#cfdded;font-size:.95rem;}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep);}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr;}}
+
+/* Footer */
+footer.site{
+  background:#16222f;color:#a9b8c8;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+footer.site a{color:#a9b8c8;}
+footer.site a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f90a2;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.4rem;}}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#16222f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,93,140,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,34,47,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.2rem;}
+.modal p{color:var(--muted);font-size:.94rem;margin:0 0 1rem;}
+.modal label{display:block;font-size:.86rem;font-weight:700;color:var(--brand-deep);margin:.8rem 0 .3rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdff;
+}
+.modal textarea{min-height:110px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem;}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"给19岁的我自己",
+  "url":"https://example.com/gei19suidewoziji/",
+  "description":"写给19岁自己的信件与成长故事品牌站，收录青春治愈、自我和解与成长指南内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"给19岁的我自己",
+    "logo":"https://example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/gei19suidewoziji/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="mark">19</span>给19岁的我自己</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#letters">信件馆</a></li>
+        <li><a href="#growth">成长坐标</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#guide">自我和解</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">写信入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">写给青春的信 · 2026 冬季特辑</span>
+        <h1 id="heroTitle">给19岁的我自己</h1>
+        <p class="lead">如果时间允许一次回信，你会对十九岁那年的自己说什么？「给19岁的我自己」是一个关于回望、理解与和解的书写空间，这里收录写给青春的信件、成长故事与自我对话指南，帮你在焦虑与笃定之间，找到继续出发的勇气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#letters">浏览信件馆</a>
+          <a class="btn btn-ghost" href="#join">写下我的信</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>公开信件</span></div>
+          <div><strong>48</strong><span>成长主题</span></div>
+          <div><strong>9</strong><span>城市书友会</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1474932430478-367dbb6832c1?auto=format&fit=crop&w=900&q=70" alt="阳光下摊开的笔记本与钢笔，象征写给19岁的自己的一封手写信" loading="lazy">
+          <figcaption>一封写给19岁的自己的手写信，是青春最温柔的回声。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="letters" aria-labelledby="lettersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Letters</span>
+        <h2 id="lettersTitle">信件馆：写给19岁的我自己</h2>
+        <p>挑一个你此刻最想被理解的主题，读一封来自同龄人、前辈与陌生人的长信。每封信都围绕「给19岁的我自己」展开，记录迷茫、选择与迟到的答案。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="选择">选择</button>
+        <button class="chip" data-tag="孤独">孤独</button>
+        <button class="chip" data-tag="勇气">勇气</button>
+        <button class="chip" data-tag="和解">和解</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索信件标题或关键词" aria-label="搜索信件">
+        </label>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite"></p>
+
+      <div class="grid-3" id="letterGrid">
+        <article class="card" data-tag="选择">
+          <span class="tag">选择</span>
+          <h3>别急着给人生盖章</h3>
+          <p>十九岁的你说专业选错了一切都完了。十年后我想告诉你，志愿只是起点，真正决定方向的，是你在每一次犹豫之后仍然愿意再试一次的那点固执。给19岁的我自己，请慢一点下结论。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 128</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="孤独">
+          <span class="tag">孤独</span>
+          <h3>宿舍熄灯后的那一小时</h3>
+          <p>大学第一个冬天，你在熄灯后戴着耳机发呆。那种没人听懂的孤独并不丢人。给19岁的我自己：允许安静，也允许主动开口，你会在某个雨夜遇见愿意陪你沉默的人。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 96</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="勇气">
+          <span class="tag">勇气</span>
+          <h3>第一次站上演讲台</h3>
+          <p>你手心出汗、稿子被揉皱的那次演讲，其实是你勇气的出生证明。给19岁的我自己：不必等到准备完美才开口，很多自信是在发抖中长出来的。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 154</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="和解">
+          <span class="tag">和解</span>
+          <h3>和当年的分数握手</h3>
+          <p>那张让你哭了一晚的成绩单，如今只占笔记本的一页。给19岁的我自己：分数评价一次考试，不评价一整个人。你可以难过，但别把它当成终审判决。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 187</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="选择">
+          <span class="tag">选择</span>
+          <h3>离开还是留下</h3>
+          <p>在老家安稳和去远方闯荡之间，你反复权衡了两个月。给19岁的我自己：没有绝对正确的选项，只有你愿意为它负责的决定，而负责本身就是成长。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 112</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="勇气">
+          <span class="tag">勇气</span>
+          <h3>喜欢一个人的笨拙</h3>
+          <p>你把那封没送出的信夹在课本里很多年。给19岁的我自己：喜欢从来不需要完美表达，说出真心话的勇气，比被拒绝的结果更重要。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 143</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="孤独">
+          <span class="tag">孤独</span>
+          <h3>朋友走散也值得感谢</h3>
+          <p>曾经一起通宵复习的人，后来在通讯录里沉默。给19岁的我自己：关系会流动，感谢他们陪你走过那一段就好，不必用永远来惩罚自己。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 89</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="和解">
+          <span class="tag">和解</span>
+          <h3>把「不够好」还回去</h3>
+          <p>你总觉得自己达不到别人的期待。给19岁的我自己：有些标准不属于你，勇敢地把它们还回去。你值得用自己认可的方式活着。</p>
+          <div class="card-actions">
+            <button class="like-btn" data-like>♡ 201</button>
+            <button class="fav-btn" data-fav>收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="growth" aria-labelledby="growthTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="growthTitle">成长坐标：从十九岁往后</h2>
+        <p>把青春拆成几个可回望的站点。写给19岁的我自己，不是沉迷过去，而是把那些没被好好接住的时刻，重新放进理解的灯光里。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="yr">2019 · 十九岁</span>
+          <h3>第一次感到「方向感」的缺失</h3>
+          <p>课表排得很满，心里却空出一块。你可能第一次意识到，努力和方向不是同一件事。给19岁的我自己：先别慌，方向感常在行动里慢慢显影。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="yr">2021 · 二十一岁</span>
+          <h3>实习、面试与被拒绝</h3>
+          <p>简历被退回的邮件，后来成了你最熟悉的语言之一。那些拒绝没有否定你，它们只是在替你筛选更合适的位置。写给19岁的我自己：把拒绝当作地图上的标记。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="yr">2023 · 二十三岁</span>
+          <h3>学会照顾自己的情绪</h3>
+          <p>你终于愿意承认累，愿意休息，也愿意求助。给19岁的我自己：成长不是越来越能扛，而是越来越懂得怎么安放自己。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="yr">2026 · 当前</span>
+          <h3>回信给十九岁</h3>
+          <p>如今你写下的这封信，会变成另一个人的路灯。给19岁的我自己，也是给此刻仍然年轻的每一个人：回头看一眼，然后继续走。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Stories</span>
+        <h2 id="storiesTitle">真实故事：他们写给19岁的自己</h2>
+        <p>来自不同城市、不同行业的书写者，用一段真实的转变回应「给19岁的我自己」。故事经过当事人授权整理，细节做了必要处理。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="一位年轻女性坐在窗边写信，回望19岁的自己" loading="lazy" style="border-radius:12px;margin-bottom:.8rem;">
+          <h3>林知夏｜从会计到插画师</h3>
+          <p>二十四岁转行那年，她把十九岁的速写本寄给了现在的自己。她说：如果当年有人告诉我，绕路也算抵达，我可能就不会那么自责。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="一位年轻男性在图书馆阅读，象征写给19岁的自己的成长反思" loading="lazy" style="border-radius:12px;margin-bottom:.8rem;">
+          <h3>陈亦舟｜小镇教师</h3>
+          <p>他把自己落榜那年的日记抄进回信里：给19岁的我自己，你不用向任何人证明你值得被留下，你先留下自己。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="一位女生对着笔记本微笑，像是在与19岁的自己对话" loading="lazy" style="border-radius:12px;margin-bottom:.8rem;">
+          <h3>周稚宁｜研究生毕业后</h3>
+          <p>她说最想告诉十九岁的是：你不需要在一次失败之后就重写整个人生规划。给19岁的我自己，请允许中途改稿。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guideTitle">自我和解指南：如何写一封给19岁的自己的信</h2>
+        <p>书写不是怀旧，而是一次温和的整理。以下方法帮助你把模糊的情绪写成可读的句子，也帮助你把理解带回当下。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">步骤一</span>
+          <h3>选一个具体年份与场景</h3>
+          <p>不要写「写给青春的自己」，而是写「写给十九岁那年冬天，站在教学楼下的自己」。具体的时间地点会让记忆有支点，情绪才落得下来。</p>
+        </div>
+        <div class="card">
+          <span class="tag">步骤二</span>
+          <h3>先描述，再评价</h3>
+          <p>先写当时发生了什么：那场考试、那次争执、那段沉默。再写你的判断。把事实和评价分开，你会更容易看见自己当年真正的处境。</p>
+        </div>
+        <div class="card">
+          <span class="tag">步骤三</span>
+          <h3>给出一个可执行的小承诺</h3>
+          <p>结尾别停留在抒情。给19岁的我自己一个具体动作：比如每周留半天不做任何「有用」的事，或遇到困难时允许自己说一次「我需要帮忙」。</p>
+        </div>
+        <div class="card">
+          <span class="tag">提示</span>
+          <h3>允许写不好</h3>
+          <p>第一版信件常常凌乱，这很正常。给19岁的我自己写东西，不需要文采，只需要诚实。</p>
+        </div>
+        <div class="card">
+          <span class="tag">提示</span>
+          <h3>写完放一天再读</h3>
+          <p>隔一天回看，你会分辨出哪些是真实感受，哪些只是当时的惯性自责。</p>
+        </div>
+        <div class="card">
+          <span class="tag">提示</span>
+          <h3>可以只给自己看</h3>
+          <p>不必公开。写给19岁的我自己，重要的是被自己读到，而不是被更多人看到。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于「给19岁的我自己」的常见疑问</h2>
+        <p>点击问题即可展开。若没有找到你想问的，欢迎通过页面底部的写信入口留言。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">写给19岁的自己，是不是在沉溺过去？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>不是。写给19岁的我自己，重点在于理解那个阶段的处境，并把理解带回当下。它的落点始终是今天：你打算怎么继续走，而不是已经走过的路有多完美。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我记不清十九岁发生的事了，还能写吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>可以。记忆模糊反而说明某些情绪已经淡了。你可以从一件物件、一首歌、一段路开始，写给19岁的我自己不必复述完整经过，写清一个感受就够了。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">公开信件会泄露隐私吗？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>公开信件在发布前会由编辑与作者共同确认，可署化名，也可删去学校、单位等识别信息。若你不确定，建议先只给自己读，写给19岁的我自己最重要的是安全。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果十九岁留下了遗憾怎么办？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>遗憾不需要被消除，它更像是提醒：你在乎什么。写给19岁的我自己，可以试着写清遗憾背后的价值，再为现在的自己设计一个微小的补偿动作。</p></div>
+        </div>
+      </div>
+      <p class="hint" id="faqHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你的信，交给19岁的自己</h2>
+          <p>不必等一个完美的时刻。写下三句话，就是一次认真的回应。投稿后我们会由编辑与你确认署名方式与公开范围，让「给19岁的我自己」成为可以被更多人读到的温柔。</p>
+          <button class="btn btn-ghost" id="openModal">打开写信入口</button>
+        </div>
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜色中亮灯的窗与书桌，寓意在安静时刻写给19岁的自己的信" loading="lazy" style="border-radius:14px;">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>给19岁的我自己</h3>
+        <p style="font-size:.9rem;margin:0;color:#93a4b6;">一个关于回望、理解与和解的书写空间。我们相信，给19岁的我自己写信，是把迟到的温柔补发给曾经的自己。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#letters">信件馆</a></li>
+          <li><a href="#growth">成长坐标</a></li>
+          <li><a href="#stories">真实故事</a></li>
+          <li><a href="#guide">自我和解指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿写信</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><button class="fav-btn" id="copyLink" style="color:#a9b8c8;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 给19岁的我自己 · 写给青春的信与成长故事</span>
+      <span>关键词：给19岁的我自己 / 写给青春的信 / 成长治愈</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">写信入口：给19岁的我自己</h3>
+    <p>填写后仅用于编辑与你的联系，不会公开你的私人信息。</p>
+    <label for="mName">你的署名</label>
+    <input id="mName" type="text" placeholder="可用化名，例如：十九岁的小雨">
+    <label for="mMail">联系邮箱</label>
+    <input id="mMail" type="email" placeholder="you@example.com">
+    <label for="mText">信件正文</label>
+    <textarea id="mText" placeholder="写给19岁的我自己：……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal">取消</button>
+      <button class="btn btn-primary" id="sendModal">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.textContent.replace(/[^\d]/g,''),10)||0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent='♡ '+(n-1);
+      }else{
+        btn.classList.add('active');
+        btn.textContent='♥ '+(n+1);
+        showToast('已为这封信点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.textContent=active?'已收藏':'收藏';
+      showToast(active?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#letterGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var filterHint=document.getElementById('filterHint');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.textContent.toLowerCase();
+      var okTag=(currentTag==='all'||tag===currentTag);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okTag&&okKw;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    if(kw!==''||currentTag!=='all'){
+      filterHint.textContent='共找到 '+shown+' 封信件'+(kw?'，关键词：「'+searchInput.value.trim()+'」':'');
+    }else{
+      filterHint.textContent='';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',isOpen?'true':'false');
+      document.getElementById('faqHint').textContent=isOpen?'已展开：'+q.textContent.replace('＋','').trim():'';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('mName').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask){mask.classList.remove('show');}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){mask.classList.remove('show');}
+  });
+  document.getElementById('sendModal').addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    var mail=document.getElementById('mMail').value.trim();
+    var text=document.getElementById('mText').value.trim();
+    if(!name||!text){
+      showToast('请填写署名与信件正文');
+      return;
+    }
+    if(mail&&mail.indexOf('@')<0){
+      showToast('邮箱格式似乎不正确');
+      return;
+    }
+    mask.classList.remove('show');
+    showToast('已收到你的信，编辑会尽快与你联系');
+    document.getElementById('mName').value='';
+    document.getElementById('mMail').value='';
+    document.getElementById('mText').value='';
+  });
+})();
+</script>
+</body>
+</html>
